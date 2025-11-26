@@ -159,4 +159,4 @@ El IR optimizado deberá:
 ---
 
 # Instrucciones
-[text](instrucciones.md)
+[Instrucciones de Compilación y Ejecución realizadas](instrucciones.md)
